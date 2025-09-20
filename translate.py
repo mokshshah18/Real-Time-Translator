@@ -68,7 +68,7 @@ def test_translate_text(text="Bonjour! Comment ça va?"):
     """
     print(f"Testing translation of: {text}")
     response = ollama.chat(model='llama3.2', messages=[
-        {'role': 'system', 'content': 'You are a translator. Translate the following text to English(DO NOT ADD ANY ADDITIONAL TEXT OTHER THAN JUST THE TRANSLATION):'},
+        {'role': 'system', 'content': 'You are a translator. Translate the following text to French(DO NOT ADD ANY ADDITIONAL TEXT OTHER THAN JUST THE TRANSLATION):'},
         {'role': 'user', 'content': text}
     ])
     translated = response['message']['content']

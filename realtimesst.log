@@ -1,0 +1,450 @@
+2025-09-18 15:16:15.199 - RealTimeSTT: realtimestt - INFO - Starting RealTimeSTT
+2025-09-18 15:16:15.206 - RealTimeSTT: realtimestt - INFO - Initializing audio recording (creating pyAudio input stream, sample rate: 16000 buffer size: 512
+2025-09-18 15:16:15.209 - RealTimeSTT: realtimestt - INFO - Initializing WebRTC voice with Sensitivity 3
+2025-09-18 15:16:15.210 - RealTimeSTT: realtimestt - DEBUG - WebRTC VAD voice activity detection engine initialized successfully
+2025-09-18 15:16:16.234 - RealTimeSTT: realtimestt - DEBUG - Silero VAD voice activity detection engine initialized successfully
+2025-09-18 15:16:16.234 - RealTimeSTT: realtimestt - DEBUG - Starting realtime worker
+2025-09-18 15:16:16.234 - RealTimeSTT: realtimestt - DEBUG - Waiting for main transcription model to start
+2025-09-18 15:16:16.938 - RealTimeSTT: realtimestt - DEBUG - Main transcription model ready
+2025-09-18 15:16:16.938 - RealTimeSTT: realtimestt - DEBUG - RealtimeSTT initialization completed successfully
+2025-09-18 15:16:16.938 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:16:16.938 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:16:16.938 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:16:18.707 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:16:18.707 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:16:18.707 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:16:18.707 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:16:20.047 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:16:20.049 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 37888
+2025-09-18 15:16:20.049 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:16:20.151 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:16:20.152 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:16:20.155 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:20.256 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:20.358 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:20.459 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:20.476 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:16:20.520 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.37 seconds
+2025-09-18 15:16:20.520 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:16:20.520 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:16:20.520 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:16:25.748 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:16:25.748 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:16:25.748 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:16:25.749 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:16:29.152 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:16:29.155 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 70656
+2025-09-18 15:16:29.156 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:16:29.261 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:16:29.262 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:16:29.264 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:29.364 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:29.466 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:29.567 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:29.649 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:16:29.673 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.41 seconds
+2025-09-18 15:16:29.673 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:16:29.673 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:16:29.673 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:16:35.868 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:16:35.869 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:16:35.869 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:16:35.869 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:16:39.511 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:16:39.514 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 74752
+2025-09-18 15:16:39.514 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:16:39.543 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:16:39.544 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:16:39.547 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:39.648 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:39.749 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:39.851 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:39.862 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:16:39.914 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.37 seconds
+2025-09-18 15:16:39.914 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:16:39.914 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:16:39.914 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:16:45.588 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:16:45.588 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:16:45.588 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:16:45.588 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:16:48.791 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:16:48.793 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 67584
+2025-09-18 15:16:48.793 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:16:48.805 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:16:48.806 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:16:48.809 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:48.911 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:49.012 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:49.113 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:49.154 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:16:49.158 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.35 seconds
+2025-09-18 15:16:49.158 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:16:49.158 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:16:49.159 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:16:54.691 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:16:54.692 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:16:54.692 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:16:54.692 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:16:55.892 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:16:55.893 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 35840
+2025-09-18 15:16:55.893 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:16:55.977 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:16:55.979 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:16:55.985 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:56.087 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:56.188 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:56.288 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:16:56.321 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:16:56.358 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.38 seconds
+2025-09-18 15:16:56.358 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:16:56.358 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:16:56.358 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:17:59.249 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:17:59.251 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:17:59.251 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:17:59.251 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:18:01.427 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:18:01.429 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 51200
+2025-09-18 15:18:01.429 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:18:01.455 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:18:01.456 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:18:01.458 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:01.559 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:01.660 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:01.761 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:01.839 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:18:01.861 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.40 seconds
+2025-09-18 15:18:01.861 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:18:01.861 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:18:01.862 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:18:07.012 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:18:07.013 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:18:07.014 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:18:07.014 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:18:08.931 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:18:08.933 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 47104
+2025-09-18 15:18:08.933 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:18:08.965 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:18:08.966 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:18:08.987 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:09.088 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:09.189 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:09.291 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:09.299 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:18:09.318 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.35 seconds
+2025-09-18 15:18:09.318 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:18:09.318 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:18:09.318 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:18:09.430 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:18:09.430 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:18:09.430 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:18:09.430 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:18:10.592 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:18:10.593 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 34816
+2025-09-18 15:18:10.593 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:18:10.599 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:18:10.599 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:18:10.605 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:10.706 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:10.807 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:10.888 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:18:10.928 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.33 seconds
+2025-09-18 15:18:10.928 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:18:10.928 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:18:10.928 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:18:12.250 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:18:12.250 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:18:12.250 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:18:12.250 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:18:13.648 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:18:13.650 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 38912
+2025-09-18 15:18:13.650 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:18:13.751 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:18:13.752 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:18:13.768 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:13.869 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:13.970 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:14.071 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:14.107 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:18:14.131 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.38 seconds
+2025-09-18 15:18:14.131 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:18:14.131 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:18:14.131 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:18:15.067 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:18:15.068 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:18:15.068 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:18:15.068 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:18:18.072 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:18:18.075 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 64512
+2025-09-18 15:18:18.075 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:18:18.124 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:18:18.125 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:18:18.132 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:18.233 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:18.335 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:18.435 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:18.519 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:18:18.555 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.43 seconds
+2025-09-18 15:18:18.555 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:18:18.555 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:18:18.556 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:18:18.852 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:18:18.852 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:18:18.852 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:18:18.852 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:18:21.967 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:18:21.969 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 66560
+2025-09-18 15:18:21.970 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:18:21.972 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:18:21.973 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:18:21.977 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:22.078 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:22.180 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:22.280 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:22.309 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:18:22.326 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.35 seconds
+2025-09-18 15:18:22.326 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:18:22.327 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:18:22.327 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:18:35.550 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:18:35.551 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:18:35.551 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:18:35.551 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:18:37.732 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:18:37.734 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 51200
+2025-09-18 15:18:37.735 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:18:37.790 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:18:37.791 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:18:37.797 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:37.898 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:37.999 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:38.101 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:38.117 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:18:38.143 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.35 seconds
+2025-09-18 15:18:38.143 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:18:38.143 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:18:38.143 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:18:38.366 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:18:38.366 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:18:38.366 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:18:38.367 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:18:39.508 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:18:39.509 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 34816
+2025-09-18 15:18:39.509 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:18:39.538 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:18:39.538 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:18:39.540 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:39.641 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:39.742 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:39.844 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:18:39.869 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:18:39.891 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.35 seconds
+2025-09-18 15:18:39.891 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:18:39.891 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:18:39.892 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:19:22.651 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:19:22.652 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:19:22.652 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:19:22.652 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:19:24.312 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:19:24.314 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 43008
+2025-09-18 15:19:24.314 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:19:24.416 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:19:24.417 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:19:24.420 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:24.521 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:24.622 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:24.724 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:24.743 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:19:24.765 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.35 seconds
+2025-09-18 15:19:24.765 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:19:24.765 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:19:24.765 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:19:26.751 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:19:26.751 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:19:26.751 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:19:26.751 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:19:29.311 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:19:29.313 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 57344
+2025-09-18 15:19:29.313 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:19:29.360 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:19:29.361 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:19:29.374 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:29.475 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:29.576 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:29.678 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:29.778 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:29.816 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:19:29.853 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.49 seconds
+2025-09-18 15:19:29.854 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:19:29.854 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:19:29.854 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:19:32.187 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:19:32.188 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:19:32.188 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:19:32.188 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:19:34.428 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:19:34.430 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 52224
+2025-09-18 15:19:34.430 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:19:34.465 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:19:34.466 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:19:34.467 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:34.569 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:34.670 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:34.771 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:34.872 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:34.875 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:19:34.926 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.46 seconds
+2025-09-18 15:19:34.926 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:19:34.926 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:19:34.926 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:19:36.990 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:19:36.991 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:19:36.991 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:19:36.991 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:19:38.212 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:19:38.213 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 35840
+2025-09-18 15:19:38.213 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:19:38.297 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:19:38.298 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:19:38.321 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:38.423 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:38.524 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:38.625 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:19:38.669 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:19:38.713 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.41 seconds
+2025-09-18 15:19:38.713 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:19:38.713 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:19:38.713 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:20:24.731 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:20:24.733 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:20:24.733 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:20:24.733 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:20:26.393 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:20:26.396 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 43008
+2025-09-18 15:20:26.396 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:20:26.422 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:20:26.424 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:20:26.425 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:20:26.526 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:20:26.628 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:20:26.729 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:20:26.750 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:20:26.753 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.33 seconds
+2025-09-18 15:20:26.753 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:20:26.753 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:20:26.753 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:20:41.891 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:20:41.891 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:20:41.891 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:20:41.892 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:20:44.370 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:20:44.371 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 56320
+2025-09-18 15:20:44.372 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:20:44.469 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:20:44.471 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:20:44.497 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:20:44.598 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:20:44.700 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:20:44.801 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:20:44.838 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:20:44.875 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.40 seconds
+2025-09-18 15:20:44.875 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:20:44.875 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:20:44.875 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:21:03.332 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:21:03.332 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:21:03.332 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:21:03.333 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:21:04.528 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:21:04.529 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 35328
+2025-09-18 15:21:04.529 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:21:04.627 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:21:04.628 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:21:04.631 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:04.732 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:04.833 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:04.934 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:04.942 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:21:04.986 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.36 seconds
+2025-09-18 15:21:04.986 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:21:04.986 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:21:04.987 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:21:07.032 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:21:07.032 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:21:07.032 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:21:07.033 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:21:09.271 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:21:09.272 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 52224
+2025-09-18 15:21:09.272 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:21:09.339 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:21:09.340 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:21:09.346 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:09.447 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:09.549 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:09.650 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:09.708 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:21:09.715 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.37 seconds
+2025-09-18 15:21:09.715 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:21:09.715 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:21:09.715 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:21:10.170 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:21:10.170 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:21:10.170 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:21:10.170 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:21:11.772 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:21:11.775 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 41984
+2025-09-18 15:21:11.775 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:21:11.780 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:21:11.782 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:21:11.795 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:11.896 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:11.998 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:12.099 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:12.197 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:21:12.201 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.42 seconds
+2025-09-18 15:21:12.202 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:21:12.202 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:21:12.202 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:21:12.729 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:21:12.729 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:21:12.729 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:21:12.729 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:21:14.530 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:21:14.531 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 45056
+2025-09-18 15:21:14.531 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:21:14.561 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:21:14.562 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:21:14.568 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:14.680 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:14.781 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:14.882 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:14.898 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:21:14.913 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.35 seconds
+2025-09-18 15:21:14.913 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:21:14.913 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:21:14.913 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:21:19.973 - RealTimeSTT: realtimestt - INFO - voice activity detected
+2025-09-18 15:21:19.973 - RealTimeSTT: realtimestt - INFO - recording started
+2025-09-18 15:21:19.973 - RealTimeSTT: realtimestt - INFO - State changed from 'listening' to 'recording'
+2025-09-18 15:21:19.974 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording stop
+2025-09-18 15:21:21.171 - RealTimeSTT: realtimestt - INFO - recording stopped
+2025-09-18 15:21:21.171 - RealTimeSTT: realtimestt - DEBUG - No samples removed, final audio length: 35840
+2025-09-18 15:21:21.172 - RealTimeSTT: realtimestt - INFO - State changed from 'recording' to 'inactive'
+2025-09-18 15:21:21.233 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'transcribing'
+2025-09-18 15:21:21.234 - RealTimeSTT: realtimestt - DEBUG - Adding transcription request, no early transcription started
+2025-09-18 15:21:21.260 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:21.360 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:21.461 - RealTimeSTT: realtimestt - DEBUG - Receive from parent_transcription_pipe after sendiung transcription request, transcribe_count: 1
+2025-09-18 15:21:21.550 - RealTimeSTT: realtimestt - INFO - State changed from 'transcribing' to 'inactive'
+2025-09-18 15:21:21.581 - RealTimeSTT: realtimestt - DEBUG - Model tiny completed transcription in 0.35 seconds
+2025-09-18 15:21:21.581 - RealTimeSTT: realtimestt - INFO - Setting listen time
+2025-09-18 15:21:21.581 - RealTimeSTT: realtimestt - INFO - State changed from 'inactive' to 'listening'
+2025-09-18 15:21:21.581 - RealTimeSTT: realtimestt - DEBUG - Waiting for recording start
+2025-09-18 15:21:48.584 - RealTimeSTT: realtimestt - INFO - KeyboardInterrupt in wait_audio, shutting down
+2025-09-18 15:21:48.584 - RealTimeSTT: realtimestt - DEBUG - Receive from stdout pipe
+2025-09-18 15:21:48.584 - RealTimeSTT: realtimestt - DEBUG - Finishing recording thread
+2025-09-18 15:21:48.585 - RealTimeSTT: realtimestt - INFO - None
+2025-09-18 15:21:48.590 - RealTimeSTT: realtimestt - DEBUG - Terminating reader process
+2025-09-18 15:21:48.796 - RealTimeSTT: realtimestt - INFO - KeyboardInterrupt in text() method
