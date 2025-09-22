@@ -47,7 +47,7 @@ def translate_continuous(input_file="realtimeSTT_log.txt", output_file="READ.txt
                 for line in new_text.splitlines():
                     if line.strip():
                         response = ollama.chat(model='llama3.2', messages=[
-                            {'role': 'system', 'content': 'You are a translator. Translate the following text to English(DO NOT ADD ANY ADDITIONAL TEXT OTHER THAN JUST THE TRANSLATION):'},
+                            {'role': 'system', 'content': 'You are a translator. Translate the following text to French(DO NOT ADD ANY ADDITIONAL TEXT OTHER THAN JUST THE TRANSLATION):'},
                             {'role': 'user', 'content': line}
                         ])
                         translated_text = response['message']['content']
