@@ -1,6 +1,8 @@
 # Real-Time Speech-to-Text, Translation, and Read-Out-Loud System
 
 ## By Moksh Shah
+Youtube video:
+https://www.youtube.com/watch?v=u-Lz-9TuRAQ&t=6s
 
 ## Overview
 This project is a real-time speech processing system that:
