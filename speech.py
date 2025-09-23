@@ -1,6 +1,4 @@
 from RealtimeSTT import AudioToTextRecorder
-import time
-import os
 
 logfile = "realtimeSTT_log.txt"
 

@@ -2,31 +2,6 @@ import os
 import ollama
 import time
 
-def translate_log_to_english():
-    # Define the input and output file names
-    logfile = "realtimeSTT_log.txt"
-    output_file = "realtimeTranslate.txt"
-    
-    # Check if the log file exists
-    if not os.path.exists(logfile):
-        print(f"Log file {logfile} does not exist.")
-        return
-    
-    # Open the log file and output file
-    with open(logfile, 'r', encoding='utf-8') as log, open(output_file, 'w', encoding='utf-8') as output:
-        for line in log:
-            line = line.strip()
-            if line:  # Skip empty lines
-                # Use Ollama to translate the line into English
-                response = ollama.translate(line, target_language="en")
-                translated_text = response.get("translation", "")
-                
-                # Write the translated text to the output file
-                output.write(translated_text + '\n')
-                print(f"Translated: {line} -> {translated_text}")
-
-    print(f"Translation completed. Output written to {output_file}")
-
 def translate_continuous(input_file="realtimeSTT_log.txt", output_file="READ.txt", delay=0.5):
     """
     Continuously monitors input file and translates new content to English
