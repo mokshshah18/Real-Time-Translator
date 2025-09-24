@@ -1,7 +1,7 @@
 import os
 import time
 
-def read_file_aloud(input_file="READ.txt", delay=0.5):
+def read_file_aloud(input_file="READ.txt", delay=0.0):
     """
     Reads text from the input file and speaks it using system TTS
     Can be tested independently
